@@ -1,0 +1,11 @@
+{
+  "version": "2.2.5",
+  "notes": "修复更新包下载卡死与断点续传，支持中断后继续下载",
+  "urls": [
+    "https://github.com/haifeng110/duigao-flags/releases/download/v2.2.5/duigao_update.exe"
+  ],
+  "sha256": "f308543fe9ccdc28f9dbcc48b9fb49dada13aebb52d08eb8e53864c8dc5c8504",
+  "size": 130230555,
+  "issued_at": "2026-12-24T08:55:12+00:00",
+  "sig": "Khp4+g5YGr2dqWXyAau+C/5MspI6EDzD0YOgu9/7f7OfDHoOC5NsfmM4a6mFeu2IDmZfMRLq9puTpLtJOJX1AA=="
+}

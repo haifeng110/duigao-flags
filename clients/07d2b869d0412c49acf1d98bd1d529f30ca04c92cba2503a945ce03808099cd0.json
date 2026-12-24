@@ -1,0 +1,10 @@
+{
+  "client_id_hash": "07d2b869d0412c49acf1d98bd1d529f30ca04c92cba2503a945ce03808099cd0",
+  "status": "active",
+  "machine_hash": "9a673f2fc91dc788f20278c34a085249cd2dc70e356a4d535502f0d746e411cc",
+  "exp": "2027-12-22",
+  "grace_days": 0,
+  "message": "",
+  "issued_at": "2026-12-24T08:55:11+00:00",
+  "sig": "mQkVpg0wF7Fg1JqZW4hFjupiyPpKFwNZOFsGWMGgElxPKUX9deozU2JAKerDkfaIM2UyqddYpUFmlu9ShPEjAw=="
+}
